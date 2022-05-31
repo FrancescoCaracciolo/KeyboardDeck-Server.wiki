@@ -43,3 +43,22 @@ This is made by the client periodically to get updates from the server<br />
     "keys": {"257": "a"},
 }
 ```
+
+## Updatemotd Request
+A updatemotd request has the "request" parameter to "updatemotd". This is made by the graphical interface if it is updated manually, or for now playing functionality.<br />
+You can divide text from its subtitle with \\auth// string. This is used to distinguish Song name from its author.
+<br />
+**Example**:
+```json
+{
+    "request": "motd",
+    "keypress": "Never Gonna Give You Up\\auth//Rick Astley",
+}
+```
+### Response
+```json
+{
+    "ok": true,
+}
+
+```
